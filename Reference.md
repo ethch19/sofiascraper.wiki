@@ -76,7 +76,7 @@ The uuid of `attribs[]` and in the `options[].attribs[]` are LINKED
                     - `name` = in string (but is a number)
             - `shared` = (boolean) true
 
-![image.png](img/image.png)
+![image](img/image.png)
 
 The “Phase” with the long paragraph of introduction is container in the `items` json with a unique ID. It contains `children[]` which is essentially the contents of the phase on the right pane. The organisation of these items are done according to `sofia:grouping:group` or something similar (sitting inside `doc`). The children of these items are then displayed when you click into them, showing the exact some logic.
 
